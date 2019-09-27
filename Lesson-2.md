@@ -30,7 +30,7 @@ This section includes somewhat easy python programs.
 ##### Goal:
 * Create a **function** that takes in a integer list and then sorts them by value using bubble sort .
 * **CHALLENGE:** Your Program should print every time a index switch occurred.
-
+* **EXTRA: ** Your program should terminate when the list is sorted. And not perform additional iterations.
 * Example:
   * Input: 5 4 3 2 1
   * Output: 
