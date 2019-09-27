@@ -79,3 +79,11 @@ Program 1:
 * Example:
   * Input: 1,2,1,0,2,3,5
   * Output: 1=2, 2=2, 0=0, 3=1, 5=1
+---
+#### Program 11:
+* Create a new python file and name it "binary.py"
+##### Goal:
+* Create a **function** that takes in a decimal integer and converts it to binary form.
+* Example:
+  * Input: 7
+  * Output: 111
