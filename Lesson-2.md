@@ -1,1 +1,3 @@
-### Lesson 2
+### Lesson 2:  
+This section includes somewhat harder python programs.
+
