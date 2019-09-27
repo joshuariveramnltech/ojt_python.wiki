@@ -37,3 +37,28 @@ Program 1:
 ##### Goal:
 * Create a python program that takes in a user string input and verify if the input is palindrome or not.  
   The program should print "Palindrome" if it is a palindrome and "Not a Palindrome" if it is not.
+---
+#### Program 5:
+* Create a new python file and name it "py_operators.py"
+##### Goal:
+* Create a python program that takes in 2 inputs, and adds them, note that the inputs should be a type integer.
+* Example:
+  * Input0: **2**
+  * Input1: **2**
+  * Output: **4**
+---
+#### Program 6:
+* Create a new python file and name it "py_operators1.py"
+##### Goal:
+* Create a python program that takes in 3 inputs. The first 2 inputs should be a number, the third must be either of these strings("add","subtract","multiply","divide"). The program should process the 2 int inputs according to what the third input is.
+* Example:
+  * Input0: **2**
+  * Input1: **2**
+  * Input2: **add**
+  * Output: **4**
+---
+#### Program 7:
+* Create a new python file and name it "py_operators2.py"
+##### Goal:
+* Create a **function** that takes in a list as an input, i.e.(['1','2','3','4','5','6']), and then returns the list's sum.
+---
