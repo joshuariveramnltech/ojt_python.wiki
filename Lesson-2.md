@@ -1,5 +1,5 @@
 ### Lesson 2:  
-This section includes somewhat harder python programs.  
+This section includes somewhat easy python programs.  
 
 ### Setup:
 * create a new folder and name it lesson-2
