@@ -62,3 +62,20 @@ Program 1:
 ##### Goal:
 * Create a **function** that takes in a list as an input, i.e.(['1','2','3','4','5','6']), and then returns the list's sum.
 ---
+#### Program 8:
+* Create a new python file and name it "py_lists_max.py"
+##### Goal:
+* Create a **function** that takes in a list as an input, i.e.(['1','2','3','4','5','6']), and then returns the most occuring element in the list.
+---
+#### Program 9:
+* Create a new python file and name it "py_lists_min.py"
+##### Goal:
+* Create a **function** that takes in a list as an input, i.e.(['1','2','3','4','5','6']), and then returns the least occuring element in the list.
+---
+#### Program 10:
+* Create a new python file and name it "py_lists_all.py"
+##### Goal:
+* Create a **function** that takes in a list as an input, i.e.(['1','2','3','4','5','6']), the program should print out how many times an element occurs in the list.
+* Example:
+  * Input: 1,2,1,0,2,3,5
+  * Output: 1=2, 2=2, 0=0, 3=1, 5=1
